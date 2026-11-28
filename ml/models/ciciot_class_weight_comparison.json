@@ -1,0 +1,19 @@
+{
+  "train_rows": 125683,
+  "test_rows": 31420,
+  "shared_groups": 0,
+  "results": [
+    {
+      "class_weight": "balanced",
+      "accuracy": 0.6728198599618078,
+      "macro_f1": 0.643898151354839,
+      "weighted_f1": 0.6725303813381553
+    },
+    {
+      "class_weight": "balanced_subsample",
+      "accuracy": 0.6731381285805219,
+      "macro_f1": 0.6400571124729261,
+      "weighted_f1": 0.6704908750183276
+    }
+  ]
+}

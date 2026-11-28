@@ -1,0 +1,10 @@
+{
+    "evaluation": "Conflict-free sample; StratifiedGroupKFold",
+    "accuracy": 0.7707160519808491,
+    "macro_f1": 0.5681433053226144,
+    "weighted_f1": 0.770449751458174,
+    "train_rows": 76029,
+    "test_rows": 19007,
+    "classes": 34,
+    "shared_groups": 0
+}
